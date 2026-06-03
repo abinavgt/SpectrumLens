@@ -2,7 +2,7 @@
 
 SpectrumLens is a modern, high-precision color picker browser extension designed for developers and designers. Leveraging the native EyeDropper API, it provides a seamless way to sample, save, and manage colors directly from your browser with a sleek, minimalist aesthetic.
 
-![SpectrumLens Interface](Screenshot%202026-06-03%20215625.png)
+![SpectrumLens Interface](Color-Picker)
 
 ## 🚀 Features
 
